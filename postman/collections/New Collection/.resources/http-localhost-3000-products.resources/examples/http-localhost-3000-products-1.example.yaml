@@ -1,0 +1,44 @@
+$kind: http-example
+name: http://localhost:3000/products
+request:
+  url: http://localhost:3000/products
+  method: GET
+  headers:
+    Content-Type: application/json
+  body:
+    type: json
+    content: "{\r
+
+      \    \"name\": \"HP Laptop\",\r
+
+      \    \"price\": 250000,\r
+
+      \    \"description\": \"HP Core i5 Laptop\"\r
+
+      }\r\n"
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    X-Powered-By: Express
+    Content-Type: application/json; charset=utf-8
+    Content-Length: "135"
+    ETag: W/"87-mhTqc0FUchpyiI9ZoVniNdpqVok"
+    Date: Fri, 25 Dec 2026 20:29:03 GMT
+    Connection: keep-alive
+    Keep-Alive: timeout=65
+  body:
+    type: json
+    content: |-
+      {
+        "message": "Products retrieved successfully",
+        "products": [
+          {
+            "id": 1,
+            "name": "HP Laptop",
+            "price": 250000,
+            "description": "HP Core i5 Laptop"
+          }
+        ]
+      }
+order: 2000
